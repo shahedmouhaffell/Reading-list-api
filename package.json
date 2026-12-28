@@ -1,0 +1,24 @@
+{
+  "name": "reading-list-api",
+  "version": "1.0.0",
+  "description": "A RESTful Reading List API built with Node.js native modules.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/books.server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shahedmouhaffell/Reading-list-api.git"
+  },
+  "keywords": [
+    "nodejs",
+    "rest-api",
+    "http",
+    "reading-list",
+    "backend"
+  ],
+  "author": "Shahed Mouhaffel",
+  "license": "ISC",
+  "type": "module"
+}
